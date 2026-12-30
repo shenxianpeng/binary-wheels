@@ -1,12 +1,12 @@
 {
-  "version": "1.18.0",
+  "version": "1.19.0",
   "post": 0,
   "sha256": {
-    "LICENSE": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643",
-    "doxygen-1.18.0-mac-arm.zip": "31d1c74467a9f6f456b4e6a4eff0c03e93d1ffa92da5fdf2d53a2f14ebaabbd7",
-    "doxygen-1.18.0-mac-intel.zip": "8045d72f6f900fd430042339c1493d6eefcc85a7f990361fb57685682f16a2f9",
-    "doxygen-1.18.0.linux.bin.tar.gz": "14fa81bdc34171edb5f1f02b1d60e74802f0439b77fa44e592565d517d72df90",
-    "doxygen-1.18.0.src.tar.gz": "a1deed70a6785bbec95a2b2a9e419dc7f7b223a9d74a8644ae611c8e2dcdd354",
-    "doxygen-1.18.0.windows.x64.bin.zip": "e84f54cfd49ef06b0b16536056dbec0c496323de28abcce53a4269463de35eaf"
+    "LICENSE": "edaef632cbb643e4e7a221717a6c441a4c1a7c918e6e4d56debc3d8739b233f6",
+    "doxygen-1.19.0-mac-arm.zip": "64c095b762646fdb172d7800cb30a42af54a7de1ef4e6cd517175773b4aa0c91",
+    "doxygen-1.19.0-mac-intel.zip": "91e80ef8d32ce4adae06c8df42ae44647b5a5080b2830068b42e6a714bf376aa",
+    "doxygen-1.19.0.linux.bin.tar.gz": "81b3d53e3bf0d99c809b027f12778bfd5f969d30a2a474d1c1c7e38a33e7eef9",
+    "doxygen-1.19.0.src.tar.gz": "cc251f5cb22e567494d4438d4974fed676b89233bcbd1bcedc75fd5aff2a7f21",
+    "doxygen-1.19.0.windows.x64.bin.zip": "aabee0ff8d34eaf597dcdffb721a5ec11152e3a285c0b59d4d1251c309d40feb"
   }
 }
